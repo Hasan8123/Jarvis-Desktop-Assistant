@@ -1,0 +1,10 @@
+myenv/
+__pycache__/
+.env
+*.pyc
+test_brain.py
+.gemini/
+.agents/
+.agent/
+_agents/
+_agent/

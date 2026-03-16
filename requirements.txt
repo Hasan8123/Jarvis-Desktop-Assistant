@@ -1,0 +1,9 @@
+webscout
+SpeechRecognition
+PyAudio
+pyttsx3
+googlesearch-python
+openai==1.58.1
+python-dotenv
+packaging==23.2
+httpx==0.27.2
